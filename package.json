@@ -1,0 +1,10 @@
+{
+  "name": "vyntrix-debugging-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Runs JavaScript/ESM syntax verification, parses error stack traces, and guards patch verification.",
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "test": "node --test test/agent.test.mjs"
+  }
+}
